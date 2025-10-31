@@ -1,0 +1,155 @@
+
+
+
+*{
+padding: 0%;
+margin: 0%;
+font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+
+height: 100vh;
+width: 100%;
+background: hsl(0, 0%, 94%);
+display: flex;
+justify-content: center;
+align-items: center;
+
+    
+}
+.box{
+width: 850px;
+height: 580px;
+background:white;
+border-radius: 15px 15px 120px 15px;
+
+}
+.flex1{
+display: flex;
+justify-content:left;
+
+}
+
+.num{
+    margin: 20px 10px;
+}
+
+input{
+width: 160px;
+height: 20px;
+padding: 32px 50px;
+font-size:22px;
+border-radius: 15px;
+cursor: pointer;
+
+}
+.line {
+display: flex;
+justify-content: right;
+
+
+}
+.line button{
+height: 100px;
+width: 100px;
+border-radius: 50px;
+background-color: hsl(259, 100%, 65%);
+position: relative;
+bottom: 20px;
+border: none;
+border-color: hsl(0, 1%, 44%);
+cursor: pointer;
+}
+.affiche{
+display: flex;
+
+}
+h4{
+    
+ 
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color: hsl(0, 1%, 44%);
+
+}
+h1{
+font-size: 60px;
+
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+
+}
+.output{
+position: relative;
+top:20px; ;
+
+}
+
+hr{
+width: 690px;
+
+}
+
+.text > #years::before{
+
+content:"y";
+color: hsl(259, 100%, 65%);
+
+}
+.text > #month::before{
+
+content:"m";
+color: hsl(259, 100%, 65%);
+}
+.text > #days::before{
+
+content:"d";
+color: hsl(259, 100%, 65%);
+}
+.text{
+position: relative;
+left: 80px;
+
+}
+.output > h1  {
+
+position: relative;
+bottom: 10px;
+left: 30px;
+}
+
+@media (max-width:600px){
+
+.box{
+width: 450px;
+height: 580px;
+
+}
+input{
+width: 80px;
+height: 10px;
+padding: 16px 25px;
+font-size:11px;
+}
+.num{
+
+    margin: 10px 5px;
+}
+
+hr{
+width: 390px;
+position: relative;
+top:20px;
+}
+.line button{
+height: 50px;
+width: 50px;
+position: relative;
+right:200px;
+top:10px;
+}
+}
+
